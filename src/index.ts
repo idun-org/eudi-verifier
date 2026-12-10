@@ -1,0 +1,8 @@
+export { VerificationError, requireHttps } from './errors.js'
+export type { VerificationErrorCode } from './errors.js'
+export { createMdocQuery } from './query.js'
+export type { ClaimValue, MdocClaim, MdocQuery } from './query.js'
+export { assertSessionActive, createPresentationSession, randomToken } from './session.js'
+export type { Clock, PresentationSession } from './session.js'
+export { verifyEncryptedPresentation } from './verify.js'
+export type { DisclosedClaim, MdocVerificationBackend, ReplayGuard, VerifiedMdoc } from './verify.js'
