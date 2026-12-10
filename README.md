@@ -1,6 +1,6 @@
-# @idun/eudi-verifier
+# @idun-org/eudi-verifier
 
-Framework-independent TypeScript foundation for EUDI presentation verification, developed under Idun. This repository is separate from the Idun website. Danish wallet behavior lives in the sibling `altid` repository.
+Framework-independent TypeScript foundation for EUDI presentation verification, developed under Idun. Source: [@idun-org/eudi-verifier](https://github.com/idun-org/eudi-verifier). This repository is separate from the Idun website. Danish wallet behavior lives in [@idun-org/altid](https://github.com/idun-org/altid).
 
 ## Current milestone
 
@@ -21,9 +21,11 @@ bun test
 bun run build
 ```
 
-The package is private while the API, release process, and license are being settled. No registry release is configured.
+The GitHub repository is public. The package retains `private: true` and remains unpublished while the API, release process, and license are being settled. No registry release is configured.
 
 ## Server integration
+
+The GitHub repository uses `@idun-org`; the local package name and imports currently use `@idun/eudi-verifier`.
 
 ```ts
 import { createMdocQuery, createPresentationSession, verifyEncryptedPresentation } from '@idun/eudi-verifier'
